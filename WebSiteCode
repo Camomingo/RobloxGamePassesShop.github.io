@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Roblox Passe Shop</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #f0f0f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: #00aaff;
+        }
+        p {
+            font-size: 1.5rem;
+            margin-top: 0;
+            color: #cccccc;
+        }
+        .coming-soon {
+            margin-top: 2rem;
+            font-size: 1.2rem;
+            color: #ff5555;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        footer {
+            position: absolute;
+            bottom: 10px;
+            font-size: 0.9rem;
+            color: #666666;
+        }
+    </style>
+</head>
+<body>
+    <h1>The Roblox Passe Shop</h1>
+    <p>Welcome to the official website of The Roblox Passe Shop.</p>
+    <div class="coming-soon">🚧 Website Under Construction - Coming Soon! 🚧</div>
+    <footer>© 2024 The Roblox Passe Shop</footer>
+</body>
+</html>
